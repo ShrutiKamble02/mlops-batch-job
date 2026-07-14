@@ -1,0 +1,28 @@
+2026-07-14 14:13:08,234 - INFO - ===== Job Started =====
+2026-07-14 14:13:08,239 - INFO - Config Loaded | seed=42, window=5, version=v1
+2026-07-14 14:13:08,239 - ERROR - Job Failed
+Traceback (most recent call last):
+  File "D:\mlops-task\run.py", line 72, in main
+    raise FileNotFoundError(f"Input file not found: {args.input}")
+FileNotFoundError: Input file not found: data.csv
+2026-07-14 14:13:56,767 - INFO - ===== Job Started =====
+2026-07-14 14:13:56,767 - INFO - Config Loaded | seed=42, window=5, version=v1
+2026-07-14 14:13:56,777 - ERROR - Job Failed
+Traceback (most recent call last):
+  File "D:\mlops-task\run.py", line 86, in main
+    raise ValueError("Required column 'close' not found")
+ValueError: Required column 'close' not found
+2026-07-14 14:22:06,451 - INFO - ===== Job Started =====
+2026-07-14 14:22:06,452 - INFO - Config Loaded | seed=42, window=5, version=v1
+2026-07-14 14:22:06,485 - INFO - Rows Loaded: 10000
+2026-07-14 14:22:06,485 - INFO - Calculating rolling mean...
+2026-07-14 14:22:06,500 - INFO - Generating signals...
+2026-07-14 14:22:06,502 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 51, 'seed': 42, 'status': 'success'}
+2026-07-14 14:22:06,503 - INFO - ===== Job Completed Successfully =====
+2026-07-14 14:22:48,565 - INFO - ===== Job Started =====
+2026-07-14 14:22:48,565 - INFO - Config Loaded | seed=42, window=5, version=v1
+2026-07-14 14:22:48,578 - INFO - Rows Loaded: 10000
+2026-07-14 14:22:48,578 - INFO - Calculating rolling mean...
+2026-07-14 14:22:48,578 - INFO - Generating signals...
+2026-07-14 14:22:48,579 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 15, 'seed': 42, 'status': 'success'}
+2026-07-14 14:22:48,579 - INFO - ===== Job Completed Successfully =====
