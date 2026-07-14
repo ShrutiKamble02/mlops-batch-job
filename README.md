@@ -41,7 +41,7 @@ mlops-batch-job/
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/mlops-batch-job.git
+git clone https://github.com/ShrutiKsmble02/mlops-batch-job.git
 cd mlops-batch-job
 ```
 
