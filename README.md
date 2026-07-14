@@ -2,7 +2,9 @@
 
 ## Overview
 
-This project implements a minimal MLOps-style batch processing pipeline in Python. It demonstrates reproducibility, input validation, structured logging, metrics generation, and configuration management.
+This project implements a minimal MLOps-style batch processing pipeline in Python as part of an ML Engineering technical assessment. The application demonstrates core MLOps concepts including configuration management, data validation, reproducibility, structured logging, metrics generation, and deployment readiness.
+
+The pipeline reads market data from a CSV file, validates the input and configuration, computes a rolling mean on the close price, generates binary trading signals, and records execution metrics in JSON format along with detailed logs. The project is designed to be deterministic through configurable random seeds and includes a Dockerfile for containerized execution.
 
 ## Features
 
